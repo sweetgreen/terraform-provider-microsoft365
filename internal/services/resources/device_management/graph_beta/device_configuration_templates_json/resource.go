@@ -45,8 +45,12 @@ type DeviceConfigurationTemplatesJsonResource struct {
 
 func NewDeviceConfigurationTemplatesJsonResource() resource.Resource {
 	return &DeviceConfigurationTemplatesJsonResource{
-		ReadPermissions:  []string{"DeviceManagementConfiguration.Read.All"},
-		WritePermissions: []string{"DeviceManagementConfiguration.ReadWrite.All"},
+		ReadPermissions: []string{
+			"DeviceManagementConfiguration.Read.All",
+		},
+		WritePermissions: []string{
+			"DeviceManagementConfiguration.ReadWrite.All",
+		},
 		ResourcePath:     "/deviceManagement/deviceConfigurations",
 	}
 }
