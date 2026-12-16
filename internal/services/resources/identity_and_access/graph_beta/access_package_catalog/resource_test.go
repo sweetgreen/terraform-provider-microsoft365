@@ -113,6 +113,8 @@ func TestUnitResourceAccessPackageCatalog_01_Minimal(t *testing.T) {
 			},
 			{
 				// An import block with identity = { id = ... } supplies the ID through the resource identity, not the import ID.
+				// Import blocks plan against the config, and timeouts are never imported, so this config has none.
+				Config:          loadUnitTestTerraform("resource_minimal_without_timeouts.tf"),
 				ResourceName:    unitTestResourceName,
 				ImportState:     true,
 				ImportStateKind: resource.ImportBlockWithResourceIdentity,
