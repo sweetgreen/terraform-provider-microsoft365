@@ -142,6 +142,7 @@ import (
 	graphBetaGroupLicenseAssignment "github.com/deploymenttheory/terraform-provider-microsoft365/internal/services/resources/groups/graph_beta/license_assignment"
 
 	// Graph Beta - Identity and Access resources
+	graphBetaIdentityAndAccessAccessPackageCatalog "github.com/deploymenttheory/terraform-provider-microsoft365/internal/services/resources/identity_and_access/graph_beta/access_package_catalog"
 	graphBetaIdentityAndAccessAdminConsentRequestPolicy "github.com/deploymenttheory/terraform-provider-microsoft365/internal/services/resources/identity_and_access/graph_beta/admin_consent_request_policy"
 	graphBetaIdentityAndAccessAdministrativeUnit "github.com/deploymenttheory/terraform-provider-microsoft365/internal/services/resources/identity_and_access/graph_beta/administrative_unit"
 	graphBetaIdentityAndAccessAdministrativeUnitDirectoryRoleAssignment "github.com/deploymenttheory/terraform-provider-microsoft365/internal/services/resources/identity_and_access/graph_beta/administrative_unit_directory_role_assignment"
@@ -428,6 +429,7 @@ func (p *M365Provider) Resources(ctx context.Context) []func() resource.Resource
 		graphBetaIdentityAndAccessCustomSecurityAttributeAllowedValue.NewCustomSecurityAttributeAllowedValueResource,
 		graphBetaIdentityAndAccessCustomSecurityAttributeDefinition.NewCustomSecurityAttributeDefinitionResource,
 		graphBetaIdentityAndAccessConditionalAccessPolicy.NewConditionalAccessPolicyResource,
+		graphBetaIdentityAndAccessAccessPackageCatalog.NewAccessPackageCatalogResource,
 		graphBetaIdentityAndAccessConnectedOrganization.NewConnectedOrganizationResource,
 		graphBetaIdentityAndAccessCrossTenantAccessDefaultSettings.NewCrossTenantAccessDefaultSettingsResource,
 		graphBetaIdentityAndAccessCrossTenantAccessPartnerSettings.NewCrossTenantAccessPartnerSettingsResource,

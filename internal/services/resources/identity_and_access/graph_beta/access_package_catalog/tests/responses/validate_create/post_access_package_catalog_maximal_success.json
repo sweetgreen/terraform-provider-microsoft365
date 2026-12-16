@@ -1,0 +1,13 @@
+{
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#identityGovernance/entitlementManagement/accessPackageCatalogs/$entity",
+  "id": "00000000-0000-0000-0000-000000000000",
+  "displayName": "unit-test-access-package-catalog-maximal",
+  "description": "Access package catalog managed by Terraform unit tests",
+  "catalogType": "UserManaged",
+  "catalogStatus": "Unpublished",
+  "isExternallyVisible": false,
+  "createdBy": "unit-test-app",
+  "createdDateTime": "2026-01-01T00:00:00Z",
+  "modifiedBy": "unit-test-app",
+  "modifiedDateTime": "2026-01-01T00:00:00Z"
+}
