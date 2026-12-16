@@ -111,6 +111,12 @@ func TestUnitResourceAccessPackageCatalog_01_Minimal(t *testing.T) {
 				ImportStateVerify:       true,
 				ImportStateVerifyIgnore: []string{"timeouts"},
 			},
+			{
+				// An import block with identity = { id = ... } supplies the ID through the resource identity, not the import ID.
+				ResourceName:    unitTestResourceName,
+				ImportState:     true,
+				ImportStateKind: resource.ImportBlockWithResourceIdentity,
+			},
 		},
 	})
 }

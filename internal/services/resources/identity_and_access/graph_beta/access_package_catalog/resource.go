@@ -81,9 +81,9 @@ func (r *AccessPackageCatalogResource) Configure(ctx context.Context, req resour
 	r.client = client.SetGraphBetaClientForResource(ctx, req, resp, ResourceName)
 }
 
-// ImportState imports the resource state.
+// ImportState imports the resource state from either an import ID or an import block identity.
 func (r *AccessPackageCatalogResource) ImportState(ctx context.Context, req resource.ImportStateRequest, resp *resource.ImportStateResponse) {
-	resource.ImportStatePassthroughID(ctx, path.Root("id"), req, resp)
+	resource.ImportStatePassthroughWithIdentity(ctx, path.Root("id"), path.Root("id"), req, resp)
 }
 
 // IdentitySchema defines the identity schema used by list operations to uniquely identify instances.

@@ -70,7 +70,8 @@ func (r *AccessPackageCatalogResource) Create(ctx context.Context, req resource.
 
 	tflog.Debug(ctx, fmt.Sprintf("Successfully created %s with ID: %s", ResourceName, object.ID.ValueString()))
 
-	resp.Diagnostics.Append(resp.State.Set(ctx, &object)...)
+	// Keep the created catalog in state, with unknown computed values as nulls, if the read-back below fails.
+	resp.Diagnostics.Append(crud.SetPartialState(ctx, &resp.State, &object)...)
 	if resp.Diagnostics.HasError() {
 		return
 	}
